@@ -31,7 +31,7 @@ export function PlanGuide() {
                 >
                     Which plan is right for you?
                 </h2>
-                <ul className="mt-12 flex w-full flex-col gap-5 md:flex-row">
+                <ul className="mt-12 flex w-full flex-col gap-5 sm:flex-col md:flex-row">
                     {personas.map((persona) => (
                         <li
                             key={persona.title}

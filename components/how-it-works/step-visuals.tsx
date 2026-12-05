@@ -188,7 +188,7 @@ export function CandidateInterviewVisual() {
                     <span className="text-xs font-medium tabular-nums text-[#1a1a1a]">
                         01:48 / 04:00
                     </span>
-                    <span className="hidden rounded-full bg-[#4b6a4a] px-4 py-2 text-xs font-semibold text-white sm:inline">
+                    <span className="hidden rounded-full bg-[#4b6a4a] px-4 py-2 text-xs font-semibold text-white inline">
                         Submit answer
                     </span>
                 </div>

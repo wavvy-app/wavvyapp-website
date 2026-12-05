@@ -421,7 +421,7 @@ export default function Home() {
                                 </div>
                             ))}
                         </div>
-                        <div className="flex w-full flex-wrap items-center justify-center gap-4 lg:justify-between">
+                        {/* <div className="flex w-full flex-wrap items-center justify-center gap-4 lg:justify-between">
                             <span className="text-xs text-[#71717a]">
                                 Customer logos
                             </span>
@@ -433,7 +433,7 @@ export default function Home() {
                                     [Logo]
                                 </span>
                             ))}
-                        </div>
+                        </div> */}
                     </div>
                 </section>
 

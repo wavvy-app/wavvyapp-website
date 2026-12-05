@@ -13,7 +13,7 @@ export function PricingHero() {
                 </p>
                 <h1
                     id="pricing-hero-heading"
-                    className="mt-4 text-balance text-[44px] font-bold leading-[1.05] tracking-[-0.035em] text-[#1a1a1a] sm:text-[68px]"
+                    className="mt-4 text-balance text-[44px] font-bold leading-[1.05] tracking-[-0.035em] text-[#1a1a1a] sm:text-[56px] md:text-[68px]"
                 >
                     Pricing that grows with your screening volume.
                 </h1>

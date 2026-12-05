@@ -83,7 +83,7 @@ function BillingToggle({
         <div
             role="radiogroup"
             aria-label="Billing cycle"
-            className="mt-8 inline-flex items-center gap-1 rounded-full border border-[#e5e5df] bg-[#f3f4ee] p-1"
+            className="mt-8 sm:mt-6 inline-flex items-center gap-1 rounded-full border border-[#e5e5df] bg-[#f3f4ee] p-1"
         >
             {cycles.map((cycle) => {
                 const active = cycle.id === value;
@@ -136,7 +136,7 @@ export function PlanCards() {
                 </p>
                 <BillingToggle value={cycle} onChange={setCycle} />
 
-                <ul className="mt-14 flex w-full flex-col gap-5 lg:flex-row">
+                <ul className="mt-14 flex w-full flex-col gap-5 sm:flex-col lg:flex-row">
                     {planOrder.map((id) => {
                         const plan = pricingPlans[id];
                         const details = planDetails[id];
@@ -224,7 +224,7 @@ export function PlanCards() {
                 <h3 className="mt-20 text-center text-2xl font-semibold tracking-[-0.02em] text-[#1a1a1a]">
                     How pricing works
                 </h3>
-                <ol className="mt-8 flex w-full flex-col gap-4 md:flex-row">
+                <ol className="mt-8 flex w-full flex-col gap-4 sm:flex-col md:flex-row">
                     {steps.map((step, i) => (
                         <li
                             key={step.title}

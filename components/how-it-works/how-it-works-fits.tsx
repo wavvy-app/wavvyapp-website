@@ -36,7 +36,7 @@ export function HowItWorksFits() {
                 >
                     Fits around the way you already work
                 </h2>
-                <ul className="mt-11 grid gap-4 md:grid-cols-3">
+                <ul className="mt-11 grid gap-3 sm:grid-cols-1 md:grid-cols-3">
                     {fits.map((fit) => (
                         <li
                             key={fit.title}
@@ -45,7 +45,7 @@ export function HowItWorksFits() {
                             <h3 className="text-lg font-semibold text-[#1a1a1a]">
                                 {fit.title}
                             </h3>
-                            <p className="mt-2 text-[15px] leading-[1.6] text-[#4a4b44]">
+                            <p className="mt-1.5 text-[14px] leading-[1.6] text-[#4a4b44]">
                                 {fit.body}
                             </p>
                         </li>
